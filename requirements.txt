@@ -1,0 +1,5 @@
+slack_sdk==3.33.1
+notion-client==2.2.1
+schedule==1.2.2
+python-dotenv==1.0.1
+tzdata==2025.1
